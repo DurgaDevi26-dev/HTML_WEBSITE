@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Durga Devi</title>
+</head>
+<body>
+    <header>
+        <h1>Contact Me</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="intro.html">Introduction</a> |
+            <a href="about.html">About Me</a> |
+            <a href="education.html">Education</a> |
+            <a href="skills.html">Skills</a> |
+            <a href="projects.html">Projects</a> |
+            <a href="media.html">Media</a> |
+            <a href="html-concepts.html">HTML Concepts</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <hr>
+
+    <main>
+        <section>
+            <h2>Send a Message</h2>
+            <p>Fields marked with * are required.</p>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Personal Details</legend>
+                    <p>
+                        <label for="name">Full name *</label><br>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" minlength="3" required>
+                    </p>
+                    <p>
+                        <label for="email">Email *</label><br>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </p>
+                    <p>
+                        <label for="phone">Phone number</label><br>
+                        <input type="tel" id="phone" name="phone" placeholder="10 digits" pattern="[0-9]{10}" title="Enter exactly 10 digits">
+                    </p>
+                    <p>
+                        <label for="age">Age</label><br>
+                        <input type="number" id="age" name="age" min="1" max="100">
+                    </p>
+                    <p>
+                        <label for="dob">Date of birth</label><br>
+                        <input type="date" id="dob" name="dob">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Preferences</legend>
+                    <p>
+                        <span>Preferred contact:</span><br>
+                        <input type="radio" id="contact-email" name="contact" value="email" checked>
+                        <label for="contact-email">Email</label>
+                        <input type="radio" id="contact-phone" name="contact" value="phone">
+                        <label for="contact-phone">Phone</label>
+                    </p>
+                    <p>
+                        <span>Topics:</span><br>
+                        <input type="checkbox" id="html" name="topic" value="html">
+                        <label for="html">HTML</label>
+                        <input type="checkbox" id="python" name="topic" value="python">
+                        <label for="python">Python</label>
+                        <input type="checkbox" id="sql" name="topic" value="sql">
+                        <label for="sql">SQL</label>
+                    </p>
+                    <p>
+                        <label for="course">Course</label><br>
+                        <select id="course" name="course">
+                            <option value="">Choose one</option>
+                            <optgroup label="BTech">
+                                <option value="cse">CSE</option>
+                                <option value="ece">ECE</option>
+                                <option value="civil">Civil</option>
+                                <option value="mech">Mechanical</option>
+                            </optgroup>
+                            <optgroup label="Degree">
+                                <option value="bca">BCA</option>
+                                <option value="bba">BBA</option>
+                                <option value="bsc">BSc</option>
+                            </optgroup>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="country">Country</label><br>
+                        <input list="countries" id="country" name="country">
+                        <datalist id="countries">
+                            <option value="India"></option>
+                            <option value="Japan"></option>
+                            <option value="Korea"></option>
+                            <option value="USA"></option>
+                        </datalist>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Message</legend>
+                    <p>
+                        <label for="message">Your message *</label><br>
+                        <textarea id="message" name="message" rows="7" cols="50" minlength="10" required placeholder="Write your message..."></textarea>
+                    </p>
+                    <p>
+                        <label for="file">Attach a file</label><br>
+                        <input type="file" id="file" name="file" accept=".jpg,.png,.pdf">
+                    </p>
+                </fieldset>
+
+                <p>
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h2>Other Ways to Reach Me</h2>
+            <address>
+                Email: <a href="mailto:abc@gmail.com">abc@gmail.com</a><br>
+                WhatsApp: <a href="https://wa.me/+918688001665">Message on WhatsApp</a>
+            </address>
+        </section>
+    </main>
+
+    <hr>
+    <footer><a href="index.html">← Back to Home</a></footer>
+</body>
+</html>

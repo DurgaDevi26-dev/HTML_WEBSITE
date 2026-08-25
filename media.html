@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media | Durga Devi</title>
+</head>
+<body>
+    <header>
+        <h1>Media Gallery</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="intro.html">Introduction</a> |
+            <a href="about.html">About Me</a> |
+            <a href="education.html">Education</a> |
+            <a href="skills.html">Skills</a> |
+            <a href="projects.html">Projects</a> |
+            <a href="media.html">Media</a> |
+            <a href="html-concepts.html">HTML Concepts</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <hr>
+
+    <main>
+        <section>
+            <h2>Images</h2>
+            <figure>
+                <img src="assets/img.jpeg" alt="Local image" width="250">
+                <figcaption>Image using the figure element.</figcaption>
+            </figure>
+            <picture>
+                <source media="(min-width: 980px)" srcset="assets/img.jpeg">
+                <source media="(min-width: 576px)" srcset="assets/myimag.png">
+                <img src="assets/images.png" alt="Responsive picture example" width="250">
+            </picture>
+        </section>
+
+        <section>
+            <h2>Audio</h2>
+            <audio controls>
+                <source src="assets/myaudio.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </section>
+
+        <section>
+            <h2>Video</h2>
+            <video controls width="500">
+                <source src="assets/myvideo.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+
+        <section>
+            <h2>YouTube Video using iframe</h2>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/zBjJUV-lzHo" title="YouTube video" allowfullscreen></iframe>
+        </section>
+
+        <section>
+            <h2>PDF using iframe</h2>
+            <iframe src="assets/Payment Status.pdf" width="600" height="500" title="PDF document"></iframe>
+        </section>
+
+        <section>
+            <h2>Google Maps using iframe</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3549.400554057643!2d78.0395672742247!3d27.175144776491777!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39747121d702ff6d%3A0xdd2ae4803f767dde!2sTaj%20Mahal!5e0!3m2!1sen!2sin!4v1787516557681!5m2!1sen!2sin" width="600" height="450" title="Taj Mahal map"></iframe>
+        </section>
+    </main>
+
+    <hr>
+    <footer><a href="index.html">← Back to Home</a></footer>
+</body>
+</html>

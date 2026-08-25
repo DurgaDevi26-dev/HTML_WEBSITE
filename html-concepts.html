@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Concepts | Durga Devi</title>
+</head>
+<body>
+    <header>
+        <h1>HTML Concepts I Practiced</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="intro.html">Introduction</a> |
+            <a href="about.html">About Me</a> |
+            <a href="education.html">Education</a> |
+            <a href="skills.html">Skills</a> |
+            <a href="projects.html">Projects</a> |
+            <a href="media.html">Media</a> |
+            <a href="html-concepts.html">HTML Concepts</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <hr>
+
+    <main>
+        <section>
+            <h2>Formatting</h2>
+            <p>
+                <strong>Strong</strong>, <em>emphasis</em>, <mark>highlight</mark>,
+                <del>deleted</del>, <ins>inserted</ins>, H<sub>2</sub>O,
+                <u>underline</u> and <kbd>Ctrl+C</kbd>.
+            </p>
+            <pre>
+Hello
+    HTML
+        Practice
+            </pre>
+            <code>print("Hello, HTML!")</code>
+        </section>
+
+        <section>
+            <h2>Lists</h2>
+            <ol>
+                <li>HTML</li>
+                <li>Python</li>
+                <li>SQL</li>
+            </ol>
+            <ul>
+                <li>Images</li>
+                <li>Audio</li>
+                <li>Video</li>
+            </ul>
+            <dl>
+                <dt>HTML</dt>
+                <dd>HyperText Markup Language</dd>
+                <dt>CSS</dt>
+                <dd>Cascading Style Sheets</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2>Table</h2>
+            <table border="1">
+                <caption>Sample Marks</caption>
+                <thead><tr><th>S.No</th><th>Subject</th><th>Marks</th></tr></thead>
+                <tbody>
+                    <tr><td>1</td><td>Hindi</td><td>82</td></tr>
+                    <tr><td>2</td><td>English</td><td>35</td></tr>
+                    <tr><td>3</td><td>Maths</td><td rowspan="2">68</td></tr>
+                    <tr><td>4</td><td>Physics</td></tr>
+                    <tr><th colspan="2">Total</th><td>217</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>HTML5 Elements</h2>
+            <details>
+                <summary>What is HTML?</summary>
+                <p>HTML stands for HyperText Markup Language.</p>
+            </details>
+            <p>Today is <time datetime="2026-08-25">25 August 2026</time>.</p>
+            <p>Learning progress: <meter min="0" max="100" value="90">90%</meter></p>
+        </section>
+
+        <section>
+            <h2>SVG Practice</h2>
+            <svg width="300" height="130" aria-label="SVG shapes">
+                <line x1="20" y1="20" x2="250" y2="20" stroke="black"></line>
+                <circle cx="60" cy="80" r="35" fill="red"></circle>
+                <rect x="130" y="50" width="70" height="60" fill="green"></rect>
+            </svg>
+            <p>Heart:</p>
+            <svg width="50" height="50" viewBox="0 0 24 24" aria-label="Heart shape">
+                <path fill="red" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+            </svg>
+        </section>
+    </main>
+
+    <hr>
+    <footer><a href="index.html">← Back to Home</a></footer>
+</body>
+</html>
